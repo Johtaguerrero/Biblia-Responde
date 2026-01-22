@@ -1,0 +1,7 @@
+{
+  "name": "Bíblia Responde",
+  "description": "Assistente bíblico com conversação por voz e texto, oferecendo respostas estruturadas, referências e aplicações práticas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
